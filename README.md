@@ -6,9 +6,7 @@ Opens the map with M and changes the camera with V in GTA VI, on two separate ke
 
 [**Download v1.0.0**](https://github.com/VERSACHIinc/Map-M-View-V/raw/main/Map-M-View-V-v1.0.0.zip)
 
-<img src="images/cover.jpg" width="820" alt="M opens the map, V changes the camera view">
-
-<img src="images/map.jpg" width="406" alt="M opens the map"> <img src="images/camera.jpg" width="406" alt="V changes the camera view">
+<img src="images/cover.png" width="820" alt="M opens the map, V changes the camera view">
 
 </div>
 
@@ -28,7 +26,7 @@ Requires Vodka or Vodka Continued, and VISE. Tested with Vodka Continued and VIS
 
 Steps 3 and 4 are both needed. If M changes the camera, View Button is still set to Camera.
 
-<img src="images/setup.jpg" width="820" alt="Map / View set to M in the launcher, View Button set to Map in the game">
+<img src="images/setup.png" width="820" alt="Map / View set to M in the launcher, View Button set to Map in the game">
 
 To uninstall, delete `scripts/map_m_view_v.luau` and set **Map / View** back to **V**.
 
